@@ -1,0 +1,15 @@
+An unhandled exception has occurred during command execution:
+Failed to find a registration for a Interaction.
+Exception type: ReactiveUI.UnhandledInteractionException`2[NuGet.Versioning.NuGetVersion,NuGet.Versioning.NuGetVersion]
+Module: System.Private.CoreLib
+Stack trace:
+   at System.Reactive.PlatformServices.ExceptionServicesImpl.Rethrow(Exception exception)
+   at System.Reactive.ExceptionHelpers.Throw(Exception exception)
+   at System.Reactive.Subjects.AsyncSubject`1.GetResult()
+   at Studio.ViewModels.ProjectScreen.Tools.DependencyManager.NugetManagerViewModel.OnSelectPackageAsync(NugetManagerModel selectedNugetModel)
+
+
+
+
+curl --location 'https://sandbox-api.huntflow.dev/v2/me'--header 'Authorization: Bearer 98a44931efdc297b23565188ff1380639d4fe7953cb9059f4a27793182b1e6b4'
+

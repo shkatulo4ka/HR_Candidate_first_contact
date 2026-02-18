@@ -1,0 +1,514 @@
+{
+  "info": {
+    "_postman_id": "3f948a0f-8085-4b4a-b710-ebda895b81b6",
+    "name": "huntflow",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "34158804",
+    "_collection_link": "https://go.postman.co/collection/34158804-3f948a0f-8085-4b4a-b710-ebda895b81b6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "vacancies",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/accounts/{{account_id}}/vacancies?mine=false",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "accounts",
+            "{{account_id}}",
+            "vacancies"
+          ],
+          "query": [
+            {
+              "key": "mine",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refresh token",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"refresh_token\": \"{{refresh_token}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/token/refresh",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "token",
+            "refresh"
+          ],
+          "query": [
+            {
+              "key": "mine",
+              "value": "false",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "me",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "454e8d18a76e31863b15e7957bd7a0e32585544ecc135a23efb706a7c9e7328f",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/me",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "me"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "SearchApplicants",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/accounts/{{account_id}}/applicants/search?only_current_status=true&vacancy=5",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "accounts",
+            "{{account_id}}",
+            "applicants",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "status",
+              "value": "3121",
+              "disabled": true
+            },
+            {
+              "key": "only_current_status",
+              "value": "true"
+            },
+            {
+              "key": "vacancy",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get an applicant",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/accounts/{{account_id}}/applicants/{{applicant_id}}",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "accounts",
+            "{{account_id}}",
+            "applicants",
+            "{{applicant_id}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get all recruitment statuses",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/accounts/{{account_id}}/vacancies/statuses",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "accounts",
+            "{{account_id}}",
+            "vacancies",
+            "statuses"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get all recruitment statuses",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/accounts/{{account_id}}/vacancies/statuses",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "accounts",
+                "{{account_id}}",
+                "vacancies",
+                "statuses"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 11 Dec 2025 13:01:07 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1098"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-request-id",
+              "value": "b20b418b-00b4-4954-83ae-49c5c30f3eac"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"items\": [\n        {\n            \"id\": 3211,\n            \"type\": \"user\",\n            \"name\": \"Новые\",\n            \"removed\": null,\n            \"order\": 1,\n            \"stay_duration\": null\n        },\n        {\n            \"id\": 3212,\n            \"type\": \"user\",\n            \"name\": \"Отправлено письмо\",\n            \"removed\": null,\n            \"order\": 2,\n            \"stay_duration\": null\n        },\n        {\n            \"id\": 3213,\n            \"type\": \"user\",\n            \"name\": \"Оценка заказчиком\",\n            \"removed\": null,\n            \"order\": 3,\n            \"stay_duration\": null\n        },\n        {\n            \"id\": 3214,\n            \"type\": \"user\",\n            \"name\": \"Интервью с HR\",\n            \"removed\": null,\n            \"order\": 4,\n            \"stay_duration\": null\n        },\n        {\n            \"id\": 3215,\n            \"type\": \"user\",\n            \"name\": \"Интервью с заказчиком\",\n            \"removed\": null,\n            \"order\": 5,\n            \"stay_duration\": null\n        },\n        {\n            \"id\": 3216,\n            \"type\": \"user\",\n            \"name\": \"Принятие решения\",\n            \"removed\": null,\n            \"order\": 6,\n            \"stay_duration\": null\n        },\n        {\n            \"id\": 3217,\n            \"type\": \"user\",\n            \"name\": \"Выставлен оффер\",\n            \"removed\": null,\n            \"order\": 7,\n            \"stay_duration\": null\n        },\n        {\n            \"id\": 3218,\n            \"type\": \"hired\",\n            \"name\": \"Оффер принят\",\n            \"removed\": null,\n            \"order\": 8,\n            \"stay_duration\": null\n        },\n        {\n            \"id\": 3219,\n            \"type\": \"user\",\n            \"name\": \"Исп. срок пройден\",\n            \"removed\": null,\n            \"order\": 9,\n            \"stay_duration\": null\n        },\n        {\n            \"id\": 3220,\n            \"type\": \"trash\",\n            \"name\": \"Отказ\",\n            \"removed\": null,\n            \"order\": 9999,\n            \"stay_duration\": null\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get an applicant's worklog",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/accounts/{{account_id}}/applicants/{{applicant_id}}/logs",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "accounts",
+            "{{account_id}}",
+            "applicants",
+            "{{applicant_id}}",
+            "logs"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Change a recruitment status for an applicant",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"vacancy\": 25,\r\n\"status\": 3151,\r\n\"comment\": \"Обработано RPA\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/accounts/{{account_id}}/applicants/{{applicant_id}}/vacancy",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "accounts",
+            "{{account_id}}",
+            "applicants",
+            "{{applicant_id}}",
+            "vacancy"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get an applicant's resume",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/accounts/{{account_id}}/applicants/{{applicant_id}}/externals/{external_id}",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "accounts",
+            "{{account_id}}",
+            "applicants",
+            "{{applicant_id}}",
+            "externals",
+            "{external_id}"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get an applicant's resume",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/accounts/{{account_id}}/applicants/{{applicant_id}}/logs",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "accounts",
+                "{{account_id}}",
+                "applicants",
+                "{{applicant_id}}",
+                "logs"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Fri, 12 Dec 2025 11:39:10 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1186"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-request-id",
+              "value": "343e568e-913a-40a7-aac9-d4c3c62d7b2a"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"page\": 1,\n    \"count\": 30,\n    \"total_pages\": 1,\n    \"items\": [\n        {\n            \"id\": 4687,\n            \"type\": \"STATUS\",\n            \"vacancy\": 79,\n            \"status\": 3211,\n            \"source\": null,\n            \"rejection_reason\": null,\n            \"created\": \"2025-12-12T14:37:06+03:00\",\n            \"employment_date\": null,\n            \"account_info\": {\n                \"id\": 644,\n                \"name\": \"fsd_recruiting@dbi.ru\"\n            },\n            \"comment\": \"\",\n            \"files\": [],\n            \"calendar_event\": null,\n            \"hired_in_fill_quota\": null,\n            \"applicant_offer\": null,\n            \"email\": null,\n            \"survey_questionary\": null,\n            \"survey_answer_of_type_a\": null\n        },\n        {\n            \"id\": 4686,\n            \"type\": \"VACANCY-ADD\",\n            \"vacancy\": 79,\n            \"status\": 3211,\n            \"source\": null,\n            \"rejection_reason\": null,\n            \"created\": \"2025-12-12T14:37:06+03:00\",\n            \"employment_date\": null,\n            \"account_info\": {\n                \"id\": 644,\n                \"name\": \"fsd_recruiting@dbi.ru\"\n            },\n            \"comment\": null,\n            \"files\": [],\n            \"calendar_event\": null,\n            \"hired_in_fill_quota\": null,\n            \"applicant_offer\": null,\n            \"email\": null,\n            \"survey_questionary\": null,\n            \"survey_answer_of_type_a\": null\n        },\n        {\n            \"id\": 4685,\n            \"type\": \"ADD\",\n            \"vacancy\": null,\n            \"status\": null,\n            \"source\": null,\n            \"rejection_reason\": null,\n            \"created\": \"2025-12-12T14:36:52+03:00\",\n            \"employment_date\": null,\n            \"account_info\": {\n                \"id\": 644,\n                \"name\": \"fsd_recruiting@dbi.ru\"\n            },\n            \"comment\": null,\n            \"files\": [],\n            \"calendar_event\": null,\n            \"hired_in_fill_quota\": null,\n            \"applicant_offer\": null,\n            \"email\": null,\n            \"survey_questionary\": null,\n            \"survey_answer_of_type_a\": null\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get all tags",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/accounts/{{account_id}}/tags",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "accounts",
+            "{{account_id}}",
+            "tags"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get all applicants' resume sources",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/accounts/{{account_id}}/applicants/sources",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "accounts",
+            "{{account_id}}",
+            "applicants",
+            "sources"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "account_id",
+      "value": ""
+    },
+    {
+      "key": "url",
+      "value": ""
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "refresh_token",
+      "value": ""
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "WTelegramClient/4.3.12": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/WTelegramClient.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/WTelegramClient.dll": {
+            "related": ".xml"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WTelegramClient/4.3.12": {
+      "sha512": "4EggNmD572hCGTp0BOHUfQ+1uUvL0ktzs6pXq4pf7cOtDOFwYUn1Pd+j/V1QwcgkY8jttk8QT1NI2lIoLF7CcA==",
+      "type": "package",
+      "path": "wtelegramclient/4.3.12",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net5.0/WTelegramClient.dll",
+        "lib/net5.0/WTelegramClient.xml",
+        "lib/net8.0/WTelegramClient.dll",
+        "lib/net8.0/WTelegramClient.xml",
+        "lib/netstandard2.0/WTelegramClient.dll",
+        "lib/netstandard2.0/WTelegramClient.xml",
+        "logo.png",
+        "wtelegramclient.4.3.12.nupkg.sha512",
+        "wtelegramclient.nuspec"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "WTelegramClient >= 4.3.12"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\FSD-User\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\FSD-User\\Documents\\pix rpa\\HR_Candidate_first_contact\\VScode-HR\\TelegramApp\\TelegramApp.csproj",
+      "projectName": "TelegramApp",
+      "projectPath": "C:\\Users\\FSD-User\\Documents\\pix rpa\\HR_Candidate_first_contact\\VScode-HR\\TelegramApp\\TelegramApp.csproj",
+      "packagesPath": "C:\\Users\\FSD-User\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\FSD-User\\Documents\\pix rpa\\HR_Candidate_first_contact\\VScode-HR\\TelegramApp\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\FSD-User\\Documents\\pix rpa\\HR_Candidate_first_contact\\NuGet.Config",
+        "C:\\Users\\FSD-User\\Documents\\pix rpa\\NuGet.Config",
+        "C:\\Users\\FSD-User\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\ProgramData\\PIX\\.nuget": {},
+        "https://api.nuget.org/v3/index.json": {},
+        "https://nuget.pix.ru/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "dependencies": {
+          "WTelegramClient": {
+            "target": "Package",
+            "version": "[4.3.12, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.206/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

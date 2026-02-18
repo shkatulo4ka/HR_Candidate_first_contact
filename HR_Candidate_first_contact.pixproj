@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RobotizationProject xmlns:i="http://www.w3.org/2001/XMLSchema-instance" z:Id="i1" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/" xmlns="http://schemas.datacontract.org/2004/07/BR.Logic">
+  <Description></Description>
+  <Files>
+    <ProjectFileItem z:Id="i2">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>true</IsMain>
+      <Path>main.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i3">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>packages.config</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i4">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>nuget.config</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i5">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Telegram.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i6">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Test Results.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i7">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Send Email.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i8">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Refresh_HF_token.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i9">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Новый скрипт.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i10">
+      <IsDirectory>false</IsDirectory>
+      <IsMain>false</IsMain>
+      <Path>Refresh_HeadHunter_token.pix</Path>
+    </ProjectFileItem>
+  </Files>
+  <MasterUploadId>4</MasterUploadId>
+  <Name>HR_Candidate_first_contact</Name>
+  <PlatformVersion xmlns:d2p1="http://schemas.datacontract.org/2004/07/System">
+    <d2p1:_Build>1</d2p1:_Build>
+    <d2p1:_Major>3</d2p1:_Major>
+    <d2p1:_Minor>0</d2p1:_Minor>
+    <d2p1:_Revision>0</d2p1:_Revision>
+  </PlatformVersion>
+  <ProjectMaterUploadIds>
+    <ProjectMaterUploadId>
+      <MasterUploadId>4</MasterUploadId>
+      <Url>https://dev-pixmaster.dbi.ru/</Url>
+    </ProjectMaterUploadId>
+  </ProjectMaterUploadIds>
+  <ProjectNamespaces xmlns:d2p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+    <d2p1:string>System</d2p1:string>
+    <d2p1:string>System.IO</d2p1:string>
+    <d2p1:string>System.Collections.Generic</d2p1:string>
+    <d2p1:string>System.Linq</d2p1:string>
+    <d2p1:string>System.Data</d2p1:string>
+    <d2p1:string>System.Xml.Linq</d2p1:string>
+    <d2p1:string>Newtonsoft.Json</d2p1:string>
+    <d2p1:string>System.Threading.Tasks</d2p1:string>
+    <d2p1:string>WTelegram</d2p1:string>
+    <d2p1:string>System.Windows.Forms</d2p1:string>
+    <d2p1:string>TL</d2p1:string>
+    <d2p1:string>System.Text.RegularExpressions</d2p1:string>
+    <d2p1:string>MailKit.Net.Smtp</d2p1:string>
+    <d2p1:string>MimeKit</d2p1:string>
+    <d2p1:string>System.Security</d2p1:string>
+    <d2p1:string>MailKit.Security</d2p1:string>
+    <d2p1:string>System.Net</d2p1:string>
+  </ProjectNamespaces>
+  <Version xmlns:d2p1="http://schemas.datacontract.org/2004/07/System">
+    <d2p1:_Build>-1</d2p1:_Build>
+    <d2p1:_Major>1</d2p1:_Major>
+    <d2p1:_Minor>7</d2p1:_Minor>
+    <d2p1:_Revision>-1</d2p1:_Revision>
+  </Version>
+</RobotizationProject>

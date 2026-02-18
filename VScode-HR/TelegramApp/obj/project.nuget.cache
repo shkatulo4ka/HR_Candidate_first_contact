@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "FeqHswLbC/Vq0/42wy5gyIri+yLxX7RBDy5FmuPrkxVC7etyFbTNA0MrjjPA9VufIJDgydSfYiX9G8X0haIXQA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\FSD-User\\Documents\\pix rpa\\HR_Candidate_first_contact\\VScode-HR\\TelegramApp\\TelegramApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\FSD-User\\.nuget\\packages\\wtelegramclient\\4.3.12\\wtelegramclient.4.3.12.nupkg.sha512"
+  ],
+  "logs": []
+}
